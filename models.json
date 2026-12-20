@@ -6,6 +6,7 @@
       "provider": "openai",
       "category": "chat",
       "endpoint": "/v1/chat/completions",
+      "pricing_unit": "1m_tokens",
       "capabilities": [
         "text",
         "streaming",
