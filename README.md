@@ -4,7 +4,7 @@ Model catalog and pricing for the Pemius API.
 
 - Base URL: https://pemius.com/v1
 - Website: https://pemius.com
-- Examples: https://github.com/pemius-ai/pemius/tree/main/examples
+- Docs: https://pemius.com/docs
 
 **updated_at:** 2026-12-20
 
